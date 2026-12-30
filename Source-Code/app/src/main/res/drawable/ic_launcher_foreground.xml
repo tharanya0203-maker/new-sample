@@ -1,0 +1,154 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep Forest Green radial aura inside adaptive safe zone -->
+    <path android:pathData="M54,18 C73.9,18 90,34.1 90,54 C90,73.9 73.9,90 54,90 C34.1,90 18,73.9 18,54 C18,34.1 34.1,18 54,18 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="44"
+                android:gradientRadius="42"
+                android:type="radial">
+                <item android:color="#3FB067" android:offset="0.0" />
+                <item android:color="#1E4D32" android:offset="0.65" />
+                <item android:color="#12301F" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft warm shadow beneath bowl -->
+    <path
+        android:fillColor="#0B1F14"
+        android:fillAlpha="0.45"
+        android:pathData="M34,76 C34,73.5 43,72 54,72 C65,72 74,73.5 74,76 C74,78.5 65,80 54,80 C43,80 34,78.5 34,76 Z" />
+
+    <!-- Fresh basil leaves rising behind food -->
+    <path android:pathData="M50,48 C39,41 33,31 37,25 C44,27 51,36 50,48 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="35"
+                android:startY="25"
+                android:endX="50"
+                android:endY="48"
+                android:type="linear">
+                <item android:color="#83E89C" android:offset="0.0" />
+                <item android:color="#2E8E4F" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M58,47 C68,39 74,29 70,24 C63,27 57,36 58,47 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="72"
+                android:startY="24"
+                android:endX="58"
+                android:endY="47"
+                android:type="linear">
+                <item android:color="#88EC9F" android:offset="0.0" />
+                <item android:color="#278046" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Golden wheat grain accent on right -->
+    <path
+        android:fillColor="#F9C74F"
+        android:pathData="M65,43 C68,40 72,39 73,42 C72,45 68,46 65,43 Z" />
+    <path
+        android:fillColor="#F4A236"
+        android:pathData="M62,48 C65,45 69,44 70,47 C69,50 65,51 62,48 Z" />
+
+    <!-- Lush green avocado slice peeking left -->
+    <path android:pathData="M34,53 C34,42 42,36 49,38 C53,41 53,51 48,57 C42,59 34,58 34,53 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="36"
+                android:startY="38"
+                android:endX="50"
+                android:endY="58"
+                android:type="linear">
+                <item android:color="#D2F482" android:offset="0.0" />
+                <item android:color="#5BB347" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#8C4F28"
+        android:pathData="M43.5,47 C46,47 47.5,49 47.5,51.5 C47.5,54 46,55.5 43.5,55.5 C41,55.5 39.5,54 39.5,51.5 C39.5,49 41,47 43.5,47 Z" />
+
+    <!-- Juicy glossy ripe red tomato center-right -->
+    <path android:pathData="M56,36 C65,36 72,42.5 72,50 C72,57.5 65,61 56,61 C47,61 42,57 42,50 C42,42.5 48,36 56,36 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="52"
+                android:centerY="42"
+                android:gradientRadius="20"
+                android:type="radial">
+                <item android:color="#FF7F6B" android:offset="0.0" />
+                <item android:color="#EA3E2C" android:offset="0.55" />
+                <item android:color="#A81E14" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Tomato specular juicy highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.65"
+        android:pathData="M49,42 C51.5,40.2 54.5,40.5 55.2,42.2 C54.5,43.8 51.8,44.4 49.5,43.8 C48.2,43.4 48,42.7 49,42 Z" />
+    <!-- Tomato little green star calyx -->
+    <path
+        android:fillColor="#2D7E42"
+        android:pathData="M56,38 L58,34 L59.5,38 L63,37 L60,40 L57,41 L54,40 L51,37 L54.5,38 Z" />
+
+    <!-- Small bright golden honey-corn accent dot -->
+    <path android:pathData="M39,51 C42,51 44,53 44,55.5 C44,57.5 42,59 39,59 C36.5,59 34.5,57.5 34.5,55.5 C34.5,53 36.5,51 39,51 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="38"
+                android:centerY="53"
+                android:gradientRadius="6"
+                android:type="radial">
+                <item android:color="#FFE680" android:offset="0.0" />
+                <item android:color="#F2A425" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Creamy glossy ceramic food bowl -->
+    <path android:pathData="M29,52 L79,52 C79,66 68.5,75.5 54,75.5 C39.5,75.5 29,66 29,52 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="52"
+                android:endX="78"
+                android:endY="75"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#F6EEDD" android:offset="0.6" />
+                <item android:color="#D9CBB0" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Fresh green decorative stripe band across bowl -->
+    <path
+        android:fillColor="#3CA360"
+        android:pathData="M31.2,59 L76.8,59 C76.2,61.6 75,63.8 73.5,65.5 L34.5,65.5 C33,63.8 31.8,61.6 31.2,59 Z" />
+    <!-- Glossy ceramic rim highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.92"
+        android:pathData="M28,51.5 C28,50 39.5,48.8 54,48.8 C68.5,48.8 80,50 80,51.5 C80,53 68.5,54.2 54,54.2 C39.5,54.2 28,53 28,51.5 Z" />
+    <!-- Subtle bowl shine arc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.55"
+        android:pathData="M35,56.5 C36,61.5 39.5,66 44.5,69 C40.5,68 35.8,63.5 34.2,57 Z" />
+    <!-- Tiny craving sparkle star top right -->
+    <path
+        android:fillColor="#FFF7D6"
+        android:pathData="M78,30 L79.4,33.6 L83,35 L79.4,36.4 L78,40 L76.6,36.4 L73,35 L76.6,33.6 Z" />
+</vector>
